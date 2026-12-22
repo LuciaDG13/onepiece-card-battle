@@ -3,7 +3,7 @@
 # Objectif
 
 L'objectif de ces tests était **d'identifier les fonctionnalités manquantes** ou à améliorer dans l'application, en observant quatre utilisateurs (sur deux sessions) interagir librement avec le jeu puis en recueillant leurs retours.
-Les tests ont été réalisés au début du développement de l’application puis une fois que le rendu de l’application nous convenait.
+Les tests ont dans un premier temps été réalisés au début du développement de l’application. Nous en avons réalisé de nouveaux une fois que le rendu de l’application nous convenait.
 
 # Participants
 Nous avons, une fois la partie visuelle statique de l’appli codée, présenté la GamePage à des utilisateurs afin d’avoir un feedback concret du visuel.
