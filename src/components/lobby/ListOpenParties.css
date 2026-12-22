@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .party-text {
   display: flex;
   align-items: center;
@@ -8,3 +9,10 @@
   font-size: 14px;
   font-weight: bold;
 }
+=======
+.party-text {
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+}
+>>>>>>> efd96bba00773adba9e961541beafbf9ef32fadd

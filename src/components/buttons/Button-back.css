@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .button-back {
   position: fixed;
   left: 10px;
@@ -16,3 +17,29 @@
   border-radius: 50%;
   cursor: pointer;
 }
+=======
+.button-back {
+    position: fixed; 
+
+    bottom: 15px; 
+    left: 15px;  
+
+    width: 50px;
+    height: 50px;
+
+    border-radius: 50%; 
+    border: none;
+
+    background-color: black;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button-text{
+    font-size: 25px;
+    font-weight: bold;
+}
+>>>>>>> efd96bba00773adba9e961541beafbf9ef32fadd

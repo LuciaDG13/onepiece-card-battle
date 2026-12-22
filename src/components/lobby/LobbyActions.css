@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .lobby-button,
 .join-button {
   background: #fff;
@@ -31,3 +32,43 @@
 .lobby-row { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; }
 .lobby-button:disabled { opacity: 0.5; cursor: not-allowed; }
 .deck-count { margin: 0; font-size: 13px; font-weight: bold; color: #fff; }
+=======
+
+.lobby-button {
+    background-color: rgb(255, 255, 255);
+    color: black;
+
+    border-radius: 10px;
+    padding: 7px;
+
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.lobby-button-leave{
+    background-color: rgb(150, 50, 50);
+    color: white;
+}
+
+.join-button {
+    background-color: white;
+    color: black;
+
+    border-radius: 12px;
+    padding: 7px;
+    margin-left: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.deconnexion-boutton {
+    position: absolute;
+    top: 7px;
+    right: 5px;
+    font-size: 10px;
+    border-radius: 6px;
+    border-color: grey;
+    padding: 3px;
+}
+>>>>>>> efd96bba00773adba9e961541beafbf9ef32fadd

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .button-login {
 
     width: 150px;
@@ -17,4 +18,25 @@
     color: white;
     font-size: 20px;
     font-weight: bold;
+=======
+.button-login {
+
+    width: 150px;
+    height: 50px;
+
+    border-radius: 12px;
+    border: black, 2px;
+
+    background-color: rgb(116, 68, 56);
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button-text{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+>>>>>>> efd96bba00773adba9e961541beafbf9ef32fadd
 }

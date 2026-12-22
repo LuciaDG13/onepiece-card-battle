@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .deck {
   box-sizing: border-box;
   width: 100%;
@@ -11,3 +12,19 @@
   border-radius: 8px;
   background-color: rgba(255, 255, 255, 0.12);
 }
+=======
+.deck {
+    width: 116px;
+    height: 70px;
+    border-radius: 12px;
+    padding-top: 4px;
+
+
+    /* flexbox */
+    flex-wrap: wrap; 
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    background-color: rgb(185, 183, 181);
+}
+>>>>>>> efd96bba00773adba9e961541beafbf9ef32fadd

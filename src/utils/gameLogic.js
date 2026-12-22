@@ -37,12 +37,20 @@ export function calculerResultatCombat(attaquante, defenseure) {
   if (attaquante.attack > defenseure.defense) {
     return {
       pvMoiDelta: -1,
+<<<<<<< HEAD
       message: `${attaquante.name} bat ${defenseure.name} : -1 PV`,
+=======
+      message: `${attaquante.name} bat ${defenseure.name}  - 1 PV`,
+>>>>>>> efd96bba00773adba9e961541beafbf9ef32fadd
     };
   }
   return {
     pvMoiDelta: 0,
+<<<<<<< HEAD
     message: `${defenseure.name} résiste à ${attaquante.name}. Aucun PV perdu.`,
+=======
+    message: `${defenseure.name} resiste a ${attaquante.name}  Aucun PV perdu`,
+>>>>>>> efd96bba00773adba9e961541beafbf9ef32fadd
   };
 }
 

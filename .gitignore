@@ -22,6 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+<<<<<<< HEAD
 
 # Netlify local
 .netlify
@@ -30,3 +31,5 @@ dist-ssr
 .env
 .env.*
 *adminsdk*.json
+=======
+>>>>>>> efd96bba00773adba9e961541beafbf9ef32fadd

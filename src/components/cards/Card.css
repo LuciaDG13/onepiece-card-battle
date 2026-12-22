@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 :root { --card-h: 120px; --card-w: 91px; }
 
 .card {
@@ -71,3 +72,67 @@
   box-shadow: 0 3px 6px rgba(0, 0, 0, 0.4);
   z-index: 2;
 }
+=======
+.card {
+    position: relative;
+    width: 80px;
+    height: 120px;
+    border: 2px solid black;
+    border-radius: 12px;
+    padding: 3px;
+    padding-top: 0px;
+    margin: 3px;
+    margin-bottom: 15px;
+
+    /* flexbox */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+}
+
+.card-title {
+    font-size: 9px;
+    margin-bottom: 6px;
+    color: rgb(27, 25, 25);
+    line-height: 1;
+}
+
+/* image */
+.card-image {
+    width: 50px;
+    height: 800px;
+    object-fit: cover;
+}
+
+/* stats */
+.card-stats {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    font-size: 10px;
+    color: rgb(27, 25, 25);
+}
+
+.cardselected {
+    filter: grayscale(100%);
+    transform: translateY(-25px);
+    background-color: rgb(104, 97, 97);
+    border: 2px solid rgb(60, 56, 56);
+    transition: 0.6s;
+}
+
+.crown {
+    position: absolute;
+    top: -15px;
+    right: -20px;
+    
+    background-color: rgb(255, 234, 112);   
+    border-radius: 50%;
+    padding: 5px;
+    padding-bottom: 12px;
+    font-size: 30px;
+    box-shadow: 0 4px 8px gray;
+}
+    
+>>>>>>> efd96bba00773adba9e961541beafbf9ef32fadd

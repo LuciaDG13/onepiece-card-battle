@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .login-space {
     background-color: rgb(0, 0, 0);
     border-radius: 12px;
@@ -28,4 +29,36 @@
     font-size: 15px;
     font-weight: bold;
     color: rgb(0, 0, 0);
+=======
+.login-space {
+    background-color: rgb(0, 0, 0);
+    border-radius: 12px;
+
+    line-height: 20px;
+
+    padding: 20px;
+    border: 3px;
+
+    position: absolute;
+    left: 27%; 
+    top: 32vh;
+    
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-text {
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+}
+
+.login-text-black {
+    font-size: 15px;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+>>>>>>> efd96bba00773adba9e961541beafbf9ef32fadd
 }

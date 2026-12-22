@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .oponent.MuiPaper-root {
   position: fixed;
   top: 8px;
@@ -31,3 +32,57 @@
 .oponent-infos { display: flex; flex-direction: column; align-items: center; gap: 2px; font-weight: bold; }
 .oponent-pv.MuiTypography-root    { font-size: 11px !important; line-height: 1 !important; color: #fff !important; letter-spacing: 2px; }
 .oponent-cards.MuiTypography-root { font-size: 9px !important;  line-height: 1 !important; color: #fff !important; }
+=======
+.oponent.MuiPaper-root{
+    width: 100px;
+    height: 120px;
+    border: 2px solid black;
+    border-radius: 12px;
+    padding: 2px;
+    margin: 3px;
+    background-color: rgb(23, 21, 21);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+    position: fixed; 
+    left: 10px; 
+    top: 10px;
+
+    box-sizing: border-box;
+}
+
+.oponent-name.MuiTypography-root {
+    font-size: 10px !important;
+    margin-bottom: 1px !important;
+    color: white !important;
+}
+
+.oponent-image.MuiAvatar-root {
+    width: 30px !important;
+    height: 30px !important;
+    border-radius: 50% !important; 
+    object-fit: cover !important; 
+    margin: 10px !important;
+}
+.oponent-infos.MuiTypography-root{
+    display: flex;
+    align-items: left;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.oponent-pv.MuiTypography-root {
+    font-size: 10px !important;
+    line-height: 1 !important;
+    color: white !important;
+    letter-spacing: 4px;
+}
+
+.oponent-cards.MuiTypography-root{
+    font-size: 9px !important;
+    line-height: 1 !important;
+    color: white !important;
+}
+>>>>>>> efd96bba00773adba9e961541beafbf9ef32fadd

@@ -1,1 +1,11 @@
+<<<<<<< HEAD
 .minicard-image { width: 12px; height: 18px; margin: 0; border-radius: 2px; object-fit: cover; }
+=======
+/* image */
+.minicard-image {
+    width: 15px;
+    height: 25px;
+    object-fit: cover;
+    margin: 2px;
+}
+>>>>>>> efd96bba00773adba9e961541beafbf9ef32fadd

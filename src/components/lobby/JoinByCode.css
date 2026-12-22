@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .join-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
 .join-input {
   padding: 10px 12px;
@@ -8,3 +9,13 @@
   min-width: 0;
   flex: 1 1 180px;
 }
+=======
+.join-input {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 10px;
+}
+
+>>>>>>> efd96bba00773adba9e961541beafbf9ef32fadd
