@@ -1,0 +1,10 @@
+.party-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 6px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+}
