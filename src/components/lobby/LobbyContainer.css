@@ -1,0 +1,19 @@
+.lobby-container {
+    background-color: rgb(60, 32, 66);
+    border-radius: 12px;
+
+    padding: 20px;
+
+    position: absolute;
+    left: 15%;
+    top: 10vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    width: 480px;
+    height: 300px;
+}

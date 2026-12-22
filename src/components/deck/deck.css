@@ -1,0 +1,14 @@
+.deck {
+    width: 116px;
+    height: 70px;
+    border-radius: 12px;
+    padding-top: 4px;
+
+
+    /* flexbox */
+    flex-wrap: wrap; 
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    background-color: rgb(185, 183, 181);
+}

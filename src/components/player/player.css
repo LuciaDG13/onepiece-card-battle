@@ -1,0 +1,68 @@
+.player.MuiPaper-root {
+    width: 120px;
+    height: 190px;
+    border: 2px solid black;
+    border-radius: 12px;
+    padding: 2px;
+    margin: 3px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: rgb(23, 21, 21) !important;
+    background-image: none !important;
+
+    position: fixed;
+    right: 10px;
+    bottom: 10px;
+
+    box-sizing: border-box;
+}
+
+.MuiTypography-root.player-name {
+    font-size: 8px !important;
+    margin-bottom: 3px !important;
+    color: white !important;
+}
+
+.MuiAvatar-root.player-image {
+    width: 30px !important;
+    height: 30px !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+}
+
+.player-infos {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 8px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.MuiTypography-root.player-hp {
+    font-size: 10px !important;
+    line-height: 1 !important;
+    color: white !important;
+    letter-spacing: 4px;
+}
+
+.MuiTypography-root.player-cards {
+    font-size: 9px !important;
+    line-height: 1 !important;
+    color: white !important;
+}
+
+.deconnexion {
+    font-size: 10px;
+    line-height: 1;
+    color: white;
+    margin: 10px;
+    background-color: grey;
+    padding: 3px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
